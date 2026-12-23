@@ -11,8 +11,8 @@ slug: getting-started
 
 Before you begin, make sure you have the following installed:
 
-- **Node.js** version 24 or higher
-- **npm** (comes with Node.js)
+- **Node.js** 24 LTS (24.15.0 or later on the 24.x line; see `.nvmrc`)
+- **npm** 10 or later (comes with Node.js)
 - A code editor (we recommend VS Code)
 
 ## Installation

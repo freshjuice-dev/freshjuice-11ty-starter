@@ -15,7 +15,7 @@ This starter includes configuration files for:
 - **Vercel** - `vercel.json`
 - **Cloudflare Pages** - `wrangler.toml`
 
-All platforms use Node 24 and run `npm run build`.
+Build with Node.js 24 LTS (24.15.0 or later on the 24.x line) and run `npm run build`.
 
 ## Netlify
 
@@ -30,7 +30,7 @@ All platforms use Node 24 and run `npm run build`.
 Set these in Netlify dashboard if needed:
 
 ```
-NODE_VERSION=24
+NODE_VERSION=24.24.0
 ```
 
 ## Vercel
@@ -62,7 +62,7 @@ _site
 3. Use these settings:
    - Build command: `npm run build`
    - Output directory: `_site`
-   - Node version: 24
+   - Environment variable: `NODE_VERSION=24.24.0`
 
 ## CloudCannon
 

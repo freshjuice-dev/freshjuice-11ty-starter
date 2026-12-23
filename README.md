@@ -25,8 +25,8 @@ A modern, fast, and accessible starter theme for building static websites with [
 
 ### Prerequisites
 
-- Node.js 24 or higher (see `.nvmrc`)
-- npm
+- Node.js 24 LTS (24.15.0 or later on the 24.x line; see `.nvmrc`)
+- npm 10 or later
 
 ### Installation
 
@@ -356,7 +356,7 @@ Configuration is in `wrangler.toml`.
 
 Configuration is in `cloudcannon.config.yaml`.
 
-All platforms use Node 24 and run `npm run build`.
+Build with Node.js 24 LTS (24.15.0 or later on the 24.x line) and run `npm run build`.
 
 ## Generated Files
 
